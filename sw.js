@@ -2,7 +2,7 @@
 // Service Worker：App Shell 缓存（手机端离线可玩）
 // 策略：导航网络优先（no-store 强制最新），资源缓存优先
 // ============================================================
-const CACHE = 'crystal-gomoku-v1.2.0';
+const CACHE = 'crystal-gomoku-v1.2.2';
 
 const SHELL = [
   './',
